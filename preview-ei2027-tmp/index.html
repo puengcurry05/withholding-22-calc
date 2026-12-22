@@ -1186,6 +1186,11 @@
           combineStatus = '비해당 — 합산해도 미달';
           combineDesc = '합산 월 보수 ' + won(r.j2027.sumPay) + ' < 80만 원이라 보수 합산 신청 요건에 해당하지 않습니다.';
         }
+        if (state.multiWorkplace && state.otherWeeklyHours > 0) {
+          var oh = state.otherWeeklyHours;
+          var other2026ok = oh >= 15 && (oh * 4.345) >= 60;
+          combineDesc += ' <b>참고:</b> 2026년에는 합산 제도가 없어 다른 사업장도 따로 판정했습니다. 다른 사업장 주 ' + fmt(oh) + '시간(월 환산 ' + fmtHours(oh * 4.345) + ')은 2026년 시간 기준(주 15시간·월 60시간) ' + (other2026ok ? '충족' : '미달') + ' — 다른 사업장의 3개월 이상·일용 여부는 따로 확인하세요.';
+        }
         setExc('exc-combine', combineOn, combineStatus, combineDesc);
 
         setExc('exc-existing', state.existingInsured,
@@ -1366,6 +1371,7 @@
           $(id).setAttribute('aria-selected', on ? 'true' : 'false');
           $(id).tabIndex = on ? 0 : -1;
         });
+        $('calc-panel').setAttribute('aria-labelledby', 'tab-hourly');
         setHoliday(true);
         setGroup('months3plus', false);
         setGroup('dailyWorker', false);
