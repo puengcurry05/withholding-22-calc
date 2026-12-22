@@ -4,9 +4,8 @@
 
 - **라이브 URL**: https://puengcurry05.github.io/withholding-22-calc/
   - 저장소: [`puengcurry05/withholding-22-calc`](https://github.com/puengcurry05/withholding-22-calc) (공개 · `main` 브랜치 루트 · GitHub Pages)
-  - 초기에 임시로 올렸던 `puengcurry05/PDF_splitter` 저장소의 `withholding-22-calc/` 폴더는 전용 저장소로 이전한 뒤 삭제했습니다.
+  - 초기에 임시로 올렸던 `puengcurry05/PDF_splitter` 저장소의 `withholding-22-calc/` 폴더는 이 전용 저장소의 Pages가 켜지는 대로 삭제합니다.
 - 법령 확인일: 2026-12-22
-- 검증 기록: `VERIFICATION.md`, 스크린샷: `screenshots/`
 
 ## 기능
 
