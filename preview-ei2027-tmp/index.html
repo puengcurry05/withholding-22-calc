@@ -431,6 +431,9 @@
       .top-in { gap: 6px; }
       .law-badge { font-size: 0.78rem; gap: 7px; padding: 9px 9px; }
     }
+    @media (max-width: 420px) {
+      .cmp-grid { grid-template-columns: minmax(0, 1fr); }
+    }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       * { transition: none !important; animation: none !important; }
