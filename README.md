@@ -4,7 +4,6 @@
 
 - **라이브 URL**: https://puengcurry05.github.io/withholding-22-calc/
   - 저장소: [`puengcurry05/withholding-22-calc`](https://github.com/puengcurry05/withholding-22-calc) (공개 · `main` 브랜치 루트 · GitHub Pages)
-  - 초기에 임시로 올렸던 `puengcurry05/PDF_splitter` 저장소의 `withholding-22-calc/` 폴더는 이 전용 저장소의 Pages가 켜지는 대로 삭제합니다.
 - 법령 확인일: 2026-12-22
 
 ## 기능
@@ -35,6 +34,13 @@
 ## AdSense 코드 넣는 위치
 
 `index.html`에 `[AdSense]` 주석 두 곳(계산기 상단, 본문 하단)을 준비해 두었습니다. 사이트 심사 승인 후 해당 주석을 해제하고 `ca-pub-...` / `data-ad-slot` 값을 채우면 됩니다.
+
+## 함께 보는 도구·글
+
+- **2027 알바 고용보험 가입 판정기** (같은 도구 모음): https://puengcurry05.github.io/aiworknote-tools/employment-insurance-2027/
+- **도구 모음 허브**: https://puengcurry05.github.io/aiworknote-tools/
+- **상세 정리 글**: https://aiworknotekr.tistory.com/entry/withholding-22-calc-2027
+- **유튜브 30초 쇼츠**: https://www.youtube.com/shorts/SGzV5dN3ji0 · 채널 https://www.youtube.com/@aiworknotekr
 
 ## 면책
 
